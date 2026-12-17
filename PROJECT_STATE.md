@@ -9,10 +9,10 @@
 - **Latest completed feature:** none.
 - **Current queue item:** FQ-001, project/toolchain bootstrap — BLOCKED pending a usable Unity Editor + Android and WebGL modules, or a configured CI runner with Unity license access.
 - **Latest APK / WebGL:** none produced. No artifacts or download links exist.
-- **GitHub Actions:** not configured yet.
+- **GitHub Actions:** no workflows are present in the repository. Actions secrets could not be inspected (`gh secret list` returned HTTP 403 for this integration), so Unity license/CI setup is unverified.
 - **Known issues:** Cannot verify a Unity editor version, create/execute a Unity build, run Unity tests, launch WebGL, or test on a physical device in this environment.
 - **Next action:** unblock FQ-001 with a Unity 6 LTS Editor and Android/WebGL modules locally, or a configured CI runner with Unity license access and supported build targets; then produce both target outputs before marking it complete or increasing version.
-- **Latest queue check:** 2026-12-17 — FQ-001 remains blocked; no relevant build executables were found. No code or feature version changes made in this continuation.
+- **Latest queue check:** 2026-12-17 — FQ-001 remains blocked; no Unity/Android/WebGL executables or workflows were found. GitHub Actions secrets inspection returned HTTP 403, so CI licensing cannot be verified. No feature code or version changes made in this continuation.
 
 ## Current truth
 No gameplay feature is implemented or verified. Repository access was verified via `gh repo view`; this does not imply a push, CI run, or build occurred.
