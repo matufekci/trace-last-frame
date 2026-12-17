@@ -11,7 +11,8 @@ Queue items are independently testable deliverables. An item is only `TAMAMLANDI
 - **Acceptance:** Unity project opens without compile/package errors; automated baseline tests pass; Android APK exists, non-empty, package/version verified and launches; same-version WebGL build loads and is playable in browser; reports record actual test status; version/build history updated.
 - **Affected systems:** Unity project, URP, Android, WebGL, CI, docs, release artifacts.
 - **Tests:** Unity batchmode import/test; Android build and APK package inspection; serve WebGL over HTTP and browser smoke test; device test if device available.
-- **Status:** ENGELLENDİ — this workspace has no Unity, Java, Android SDK/adb, or WebGL build toolchain. Repository lookup works. No artifacts generated.
+- **Progress:** Unity project skeleton, URP/Input System package manifest, generated prototype scene/build editor methods, keyboard/touch movement prototype, EditMode tests and GitHub Actions Android/WebGL/test workflow are now present. Source structure has not been imported or compiled by Unity.
+- **Status:** ENGELLENDİ — no local Unity, Java, Android SDK/adb, or WebGL build toolchain. Actions workflow is configured but has not yet produced verified artifacts; license secrets cannot be inspected from this integration (HTTP 403). No APK/WebGL outputs generated.
 
 ## Pending
 

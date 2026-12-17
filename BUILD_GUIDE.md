@@ -7,7 +7,7 @@
 - Exact Unity and package versions must be pinned after verifying current supported releases. Do not guess version compatibility.
 
 ## Current state
-This checkout is only tracking documentation. It is not yet a Unity project and cannot be built. FQ-001 is blocked. No build output should be inferred from this guide.
+A Unity scaffold is present with editor-generated baseline scene/build methods, URP and Input System dependencies, an EditMode test assembly and `.github/workflows/unity-build.yml`. The configured project editor is 6000.0.38f1 and URP package 17.0.3; neither has been verified by an actual Unity import in this environment. The CI workflow requires a valid Unity license (`UNITY_LICENSE`, or the configured email/password activation route) and a runner capable of Android IL2CPP and WebGL. FQ-001 remains blocked until Unity tests, APK build/package verification, WebGL browser smoke test and (if available) Android device validation have succeeded. No artifact should be inferred from source alone.
 
 ## Completion workflow
 1. Establish and document supported Unity LTS/editor and package versions.
