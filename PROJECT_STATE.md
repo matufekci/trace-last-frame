@@ -9,10 +9,10 @@
 - **Latest completed feature:** none (FQ-001 scaffold is implemented but blocked before acceptance).
 - **Current queue item:** FQ-001, project/toolchain bootstrap — BLOCKED pending actual Unity import/tests, Android APK and WebGL builds and runtime verification.
 - **Latest APK / WebGL:** none produced. No artifacts or download links exist.
-- **GitHub Actions:** Android, WebGL and EditMode test workflow added. Actions secrets could not be inspected (`gh secret list` returned HTTP 403); CI run must establish whether Unity license secrets and target availability are configured.
-- **Known issues:** No local Unity compiler/build, APK install, browser runtime or device test. URP asset creation and package compatibility remain unverified until Unity executes.
-- **Next action:** trigger/inspect the GitHub workflow on this branch. Resolve missing license/secrets or version/package errors; only mark FQ-001 done after artifacts and browser/device checks are real.
-- **Latest queue check:** 2026-12-17 — source scaffold and CI added; no local Unity/Android/WebGL executables. CI secrets cannot be inspected (HTTP 403). No feature version change or artifacts generated in this environment.
+- **GitHub Actions:** Android, WebGL and EditMode test workflow added on this feature branch. GitHub currently reports no registered workflows (`gh workflow list` empty); manual dispatch returns 404 because Actions only registers workflows present on the default branch. Actions API/secrets inspection is blocked by integration HTTP 403. No CI run exists.
+- **Known issues:** No local Unity compiler/build, APK install, browser runtime or device test. URP asset creation, package compatibility, and GameCI invocation remain unverified until Unity executes.
+- **Next action:** make workflow available from the default branch or provide a Unity-capable runner; ensure license secrets/access, then inspect CI results and resolve compile/build/browser failures. Only mark FQ-001 done after artifacts and runtime checks are real.
+- **Latest queue check:** 2026-12-17 — added source scaffold and CI configuration; exhaustive local tool search found no Unity/Android/WebGL executables. CI workflow cannot be dispatched from branch-only definition; Actions API returns 403 and no run/artifacts are visible. No feature version change or artifacts generated in this environment.
 
 ## Current truth
 No gameplay feature is implemented or verified. Repository access was verified via `gh repo view`; this does not imply a push, CI run, or build occurred.

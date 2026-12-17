@@ -12,7 +12,7 @@ Queue items are independently testable deliverables. An item is only `TAMAMLANDI
 - **Affected systems:** Unity project, URP, Android, WebGL, CI, docs, release artifacts.
 - **Tests:** Unity batchmode import/test; Android build and APK package inspection; serve WebGL over HTTP and browser smoke test; device test if device available.
 - **Progress:** Unity project skeleton, URP/Input System package manifest, generated prototype scene/build editor methods, keyboard/touch movement prototype, EditMode tests and GitHub Actions Android/WebGL/test workflow are now present. Source structure has not been imported or compiled by Unity.
-- **Status:** ENGELLENDİ — no local Unity, Java, Android SDK/adb, or WebGL build toolchain. Actions workflow is configured but has not yet produced verified artifacts; license secrets cannot be inspected from this integration (HTTP 403). No APK/WebGL outputs generated.
+- **Status:** ENGELLENDİ — no local Unity, Java, Android SDK/adb, or WebGL build toolchain. Workflow is only on this non-default branch, so GitHub does not register/dispatch it yet (`gh workflow list` empty; dispatch 404). Actions API/secrets access returns HTTP 403. No APK/WebGL outputs generated.
 
 ## Pending
 
